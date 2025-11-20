@@ -1,0 +1,25 @@
+const express=require('express')
+const { verifyTokenAndIsAdmin, verifyToken } = require('../middlewares/verifyToken')
+const { createPostCtrl, getAllPostsCrtl, getPostById, deletePost, updatePostCrtl, updatePostPhotoCrtl, toggelLikesPost, getPostCount, toggleLikesCtrl, deleteAllPosts } = require('../controllers/postController')
+const photoUpload = require('../middlewares/uploadPhoto')
+const validateId = require('../middlewares/validateId')
+const router=express.Router()
+
+router.route('/')
+
+.post(verifyToken,photoUpload.single("image"),createPostCtrl)
+.get(getAllPostsCrtl)
+router.route('/count')
+.get(getPostCount)
+router.route('/delete')
+.delete(deleteAllPosts)
+router.route('/:id')
+.get(getPostById)
+.delete(validateId,verifyToken,deletePost)
+.put(validateId,verifyToken,updatePostCrtl)
+router.route('/update-image/:id')
+.put(validateId,verifyToken,photoUpload.single("image"),updatePostPhotoCrtl)
+router.route('/likes/:id')
+.put(validateId,verifyToken,toggleLikesCtrl)
+
+module.exports=router
