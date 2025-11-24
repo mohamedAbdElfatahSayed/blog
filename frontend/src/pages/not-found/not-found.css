@@ -1,0 +1,33 @@
+.not-found{
+    width: 100%;
+    height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.not-found-title{
+    text-transform: uppercase;
+    color: var(--blue-color);
+    font-size: 30px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+.not-found-text{
+    text-transform: uppercase;
+    color: var(--red-color);
+    font-size: 30px;
+    font-weight: 800; 
+    margin: 20px 0;
+
+}
+.not-found-link{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    border-radius: 7px;
+    border: none;
+    text-decoration: none;
+    color: var(--white-color);
+}

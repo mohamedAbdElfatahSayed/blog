@@ -1,0 +1,30 @@
+.add-comment-form{
+    width: 90%;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    padding: 10px;
+
+}
+.comment-input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    margin-bottom: 10px;
+}
+.btn-comment{
+    background-color: var(--dark-color);
+    padding: 7px ;
+    border-radius: 7px;
+    border: none;
+    color: var(--white-color);
+    text-transform: uppercase;
+    transition: all .07s ease;
+    cursor: pointer;
+}
+.btn-comment:hover{
+    background-color: var(--blue-color);
+}

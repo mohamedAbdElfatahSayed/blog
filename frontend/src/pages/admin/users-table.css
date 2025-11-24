@@ -1,0 +1,165 @@
+.table-container{
+    width: 100%;
+
+    display: flex;
+    align-items: start;
+}
+
+.table-wrapper{
+    width: 95%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    background-color: var(--white-color);
+}
+.table-title{
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--gray-color);
+    margin: 15px ;
+    text-transform: capitalize;
+    border-bottom: 2px solid var(--gray-color);
+}
+.table{
+    margin: 20px 10px;
+    width: 95%;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: var(--white-color);
+
+}
+.table th, .table td{
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid var(--gray-color);
+}
+.table th{
+    background-color: var(--green-sea-color);
+    color: var(--white-color);
+    text-transform: capitalize;
+
+}
+
+.table tr:nth-child(even){
+    background-color: var(--gray1-color);
+    border: none;
+
+} 
+.table tr:hover{
+    background-color: var(--gray-color);
+    color: var(--white-color);
+}  
+.table-user-image{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.table-user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.table-actions{
+    display: flex;
+    gap: 10px;
+    align-items: center;    
+
+}
+.table-actions button a{
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 14px;
+}
+.table-actions button{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    color: var(--white-color);
+    cursor: pointer;
+    font-size: 14px;
+    background-color: var(--green-color);
+    text-transform: capitalize;
+}
+.table-actions button:last-child{
+    background-color: var(--red-color);
+}
+@media (max-width:1200px) {
+    .table-container{
+        /* flex-direction: column;
+        align-items: center; */
+    }
+    .table th, .table td{
+        padding: 5px;
+        width: 90px;
+        font-size: 14px;
+    }
+     .table-user{
+        flex-direction: column;
+        gap: 5px;
+    }
+    .table-user-image{
+        width: 40px;
+        height: 40px;
+    }
+    .table-actions button{
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    .table-actions button a{
+        font-size: 12px;
+    }
+    .table-title{
+        font-size: 18px;
+        margin: 10px  15px 0 ;
+    }
+     .table-actions{
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+@media (max-width:780px) {
+    .table-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .table th, .table td{
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+     .table-user{
+        flex-direction: column;
+        gap: 5px;
+    }
+    .table-user-image{
+        width: 40px;
+        height: 40px;
+    }
+    .table-actions button{
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    .table-actions button a{
+        font-size: 12px;
+    }
+    .table-title{
+        font-size: 18px;
+        margin: 10px  15px 0 ;
+    }
+     .table-actions{
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+@media (max-width:540px) {
+    .table{
+        width: 100%;
+    }
+   
+   
+}

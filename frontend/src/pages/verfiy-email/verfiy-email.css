@@ -1,0 +1,36 @@
+.verfiy-email{
+    width: 100%;
+    height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.verfiy-email-icon{
+    font-size: 35px;
+    color: var(--green-color);
+}
+.verfiy-email-title{
+    font-size: 35px;
+    color: var(--green-color);
+    text-transform: capitalize;
+}
+.verfiy-email-link{
+    margin: 20px 0;
+    padding: 10px 30px;
+    background-color: black;
+    color: var(--white-color);
+    text-transform: capitalize;
+    border-radius: 8px;
+    transition: all 0.6s ease;
+}
+.verfiy-email-link:hover{
+    padding: 13px 33px;
+    margin: 17px;
+}
+.verfiy-email-notfound{
+    font-size: 35px;
+    color: var(--green-color);
+    font-weight: bold;
+    text-transform: uppercase;
+}

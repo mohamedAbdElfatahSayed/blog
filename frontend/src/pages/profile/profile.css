@@ -1,0 +1,118 @@
+.profile{
+
+}
+.profile-header{
+     width: 100%;
+  
+}
+.profile-posts-title{
+    margin: 20px 10px;
+    text-transform: uppercase;
+    border-bottom: 2px solid black;
+    width: fit-content;
+    padding: 10px;
+    font-weight: 700;
+}
+.profile-header-image-warrper{
+    width: 95%;
+    margin: 20px auto;
+     height: 400px;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+
+  
+}
+.loader-center{
+    width: 100%;    
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+    height: 400px;
+    
+}
+.profile-header-image{
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.update-photo-icon{
+     
+    position: absolute;
+    bottom: 10px;
+    right: calc(50% - 80px);
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+}
+.profile-username{
+    margin-top: 15px;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--white-color);
+    text-transform: capitalize;
+}
+.profile-boi{
+    margin-top: 10px;
+    font-size: 16px;
+    color: var(--white-color);
+}
+.update-photo-icon{
+    position: absolute;
+    bottom:   50%;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+}
+.upload-btn{
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.user-date-joined{
+    margin-top: 5px;
+    font-size: 14px;
+    color: var(--white-color);
+    font-weight: 300;
+}
+.update-profile-btn{
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: var(--white-color);
+    color: var(--blue-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.7s ease;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: capitalize;
+}
+.delete-profile{
+    margin-top: 20px;
+    text-align: center;
+}
+.delete-profile button{
+    padding: 8px 16px;
+    background-color: var(--red-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: capitalize;
+}

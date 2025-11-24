@@ -1,0 +1,40 @@
+.pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin-bottom: 10px;
+ 
+}
+.page{
+    width: 30px;
+    height: 30px;
+    color: var(--white-color);
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.6s ease;
+}
+.page:hover,.previous:hover,.next:hover{
+    background-color: var(--pumpkin-color);
+}
+.page,.previous,.next{
+    cursor: pointer;
+
+        background-color: var(--green-color);
+        
+
+}
+
+.previous,.next{
+    padding: 5px 10px;
+    background-color: var(--green-color);
+color: var(--white-color);
+        border-radius: 7px; 
+        border: none;
+    }
+    .active{
+        background-color: var(--red-color);
+    }

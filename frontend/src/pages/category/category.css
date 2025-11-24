@@ -1,0 +1,43 @@
+.category-title{
+    margin: 10px 0;
+    border-bottom: 2px solid var(--primary-color);
+    padding: 10px;
+    width: fit-content;
+    text-transform: capitalize;
+}
+.no-posts-cat{
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 84vh;
+}
+.no-posts-category-title{
+    margin-bottom: 20px;
+    text-transform: capitalize;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--red-color);
+
+}
+.back-to-posts-btn{
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: var(--green-color);
+    color: var(--white-color);
+    border-radius: 7px;
+    font-size: 18px;
+    border: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.no-posts-category{
+    color: var(--blue-color);
+    text-transform: capitalize;
+    font-weight: 700;
+}

@@ -1,0 +1,127 @@
+.post-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.post-details-image-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    margin-bottom: 20px;
+    padding: 10px;
+    gap: 10px;
+}
+.post-details-image{
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+.update-post-label{
+    cursor: pointer;
+    text-transform: capitalize;
+    padding: 10px;
+    width: 100%;
+    margin: 20px 0;
+    border-radius:7px;
+}
+
+.update-post-image-form{
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    border-radius:7px;
+}
+
+.btn-submit{
+    padding: 10px;
+    cursor: pointer;
+     transition: all .7s ease;
+     border-radius: 9px;
+
+}
+.post-details-user-info{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.post-details-title{
+    align-items: start;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: capitalize;
+    display: block;
+    width: 90%;
+}
+.post-details-user-image{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.post-details-user{
+    text-transform: capitalize;
+}
+.like-icon{
+    cursor: pointer;
+    font-size: 24px;
+    color: var(--blue-color);
+}
+.post-details-user{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.post-details-description{
+    width: 90%;
+    font-size: 18px;
+    margin: 10px 0;
+}
+.post-details-icon-wrapper{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+.bi-hand-thumbs-up-fill,.bi-pencil-square,.bi-trash-fill{
+    cursor: pointer;
+}
+ .post-username{
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+ }
+.post-details-info-write{
+    padding: 10px ;
+    width: 90%;
+    display: flex;
+    font-size: 20px;
+}
+@media (max-width:720px){
+    .post-details-image{
+        width: 98%;
+        height: 450;
+    }
+}
+
+@media (max-width:520px) {
+    .post-details-image{
+        width: 98%;
+        height: 250px;
+    }
+    .post-details-description{
+        font-size: 16px;
+    }
+    .bi-hand-thumbs-up-fill,.bi-pencil-square,.bi-trash-fill{
+    font-size: 20px;
+}
+.post-details-info-write{
+    font-size: 16px;
+}
+}

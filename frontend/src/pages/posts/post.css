@@ -1,0 +1,11 @@
+.posts-section{
+    display: flex;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+@media (max-width:860px) {
+    .posts-section{
+        flex-direction: column;
+    }
+}

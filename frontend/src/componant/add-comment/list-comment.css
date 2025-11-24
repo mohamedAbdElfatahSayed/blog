@@ -1,0 +1,52 @@
+.comment-list{
+    width: 70%;
+   
+}
+.comment-item{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 7px;
+    border:1px solid var(--dark-color);
+    text-transform: capitalize;
+}
+.comment-text-item{
+    margin: 10px;
+}
+.comment-item-info{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 600;
+margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-transform: capitalize;
+}
+.bi-trash-fill, .bi-pencil-square{
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: all 0.7s ease;
+}
+.bi-trash-fill:hover, .bi-pencil-square:hover{
+    font-size: 28px;
+}
+
+.comment-icon-item{
+    width: 100%;
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+}
+@media (max-width:780px) {
+    .comment-list{
+        width: 90%;
+    }
+}
